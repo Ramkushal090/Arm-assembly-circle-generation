@@ -1,3 +1,5 @@
+<img width="800" height="600" alt="Doreamon" src="https://github.com/user-attachments/assets/4fb87c86-55fa-48a0-b366-ab62600c0dce" />
+
 # Doraemon Drawing Using ARM Cortex-M4 Assembly
 
 A graphics-generation project implemented using **ARM Cortex-M4 Assembly**, where five circles are generated using parametric circle equations to create a simplified Doraemon figure.
